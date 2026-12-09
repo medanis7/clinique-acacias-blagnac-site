@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "site_name": "Clinique Vétérinaire des Acacias",
+    "tagline": "Ils adoreront y revenir !",
+    "city": "Blagnac",
+    "language": "fr",
+    "description": "Clinique vétérinaire des Acacias à Blagnac (31) : médecine générale, prévention, chirurgie, imagerie et analyses pour chiens et chats. Parking privé, demande de rendez-vous en ligne.",
+    "url": "https://clinique-acacias-blagnac.pages.dev",
+    "og_image": "/images/client/clinique-acacias-blagnac.jpg",
+    "theme_color": "#1b6ca8"
+  },
+  "brand": {
+    "logo": "/images/client/logo.png",
+    "logo_alt": "Clinique Vétérinaire des Acacias, Blagnac",
+    "name_short": "Les Acacias",
+    "name_full": "Clinique Vétérinaire des Acacias"
+  },
+  "contact": {
+    "phone_display": "05 61 71 24 02",
+    "phone_link": "+33561712402",
+    "email": "cvacacias31700@gmail.com",
+    "address_line1": "42 avenue Lucien Servanty",
+    "address_line2": "31700 Blagnac, France",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=42+avenue+Lucien+Servanty+31700+Blagnac",
+    "parking": "Parking privé à disposition devant la clinique",
+    "shop_url": "https://www.vetorino.com/veterinaire/blagnac-31700",
+    "shop_label": "Boutique en ligne Vetorino"
+  },
+  "nav": [
+    { "label": "Nos services", "href": "#services" },
+    { "label": "L'équipe", "href": "#equipe" },
+    { "label": "Horaires", "href": "#horaires" },
+    { "label": "Vaccins", "href": "#vaccins" },
+    { "label": "FAQ", "href": "#faq" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "cta": {
+    "booking_label": "Demander un rendez-vous",
+    "call_label": "Appeler la clinique",
+    "phone_label": "05 61 71 24 02"
+  },
+  "hero": {
+    "eyebrow": "Clinique vétérinaire à Blagnac",
+    "title": "Ils adoreront y revenir !",
+    "subtitle": "Une équipe attentionnée pour chiens et chats, de l'arrivée du chiot jusqu'aux soins du senior. Médecine générale, prévention, chirurgie et imagerie, au calme, à Blagnac.",
+    "image": "/images/client/clinique-acacias-blagnac.jpg",
+    "image_alt": "Vétérinaire de la clinique des Acacias tenant un chaton lors d'une consultation",
+    "badges": [
+      { "icon": "paw", "label": "Chiens et chats" },
+      { "icon": "car", "label": "Parking privé" },
+      { "icon": "heart", "label": "Suivi personnalisé" }
+    ],
+    "stats": [
+      { "value": "Lun–Sam", "label": "Accueil en continu" },
+      { "value": "5", "label": "Jours de consultations" },
+      { "value": "100%", "label": "Sur rendez-vous" }
+    ]
+  },
+  "highlights": [
+    { "icon": "shield", "title": "Médecine préventive", "text": "Des suivis adaptés à chaque âge de la vie, du premier vaccin au bilan senior." },
+    { "icon": "stethoscope", "title": "Médecine générale", "text": "Diagnostic, traitement et accompagnement bienveillant en cas de maladie." },
+    { "icon": "syringe", "title": "Chirurgie adaptée", "text": "Protocoles anesthésiques personnalisés et prise en charge de la douleur." },
+    { "icon": "scan", "title": "Imagerie et analyses", "text": "Radiographie, échographie et laboratoire sur place pour un diagnostic rapide." }
+  ],
+  "services": {
+    "eyebrow": "Nos services",
+    "title": "Un accompagnement à chaque étape de sa vie",
+    "intro": "À la clinique des Acacias, nous prenons soin de vos animaux avec une approche personnalisée, préventive et bienveillante. Chaque consultation est un moment d'échange.",
+    "items": [
+      {
+        "icon": "stethoscope",
+        "title": "Médecine générale",
+        "text": "Suivi médical global de votre animal : diagnostic, traitement et accompagnement en cas de maladie, avec des conseils clairs pour la maison.",
+        "points": ["Consultations de suivi", "Diagnostic et traitement", "Conseils personnalisés"]
+      },
+      {
+        "icon": "shield",
+        "title": "Médecine préventive",
+        "text": "Un suivi ajusté à l'âge et au mode de vie : pédiatrie, puberté, bilan annuel et suivi renforcé des seniors.",
+        "points": ["Chiot et chaton : premiers vaccins", "Consultation annuelle adulte", "Dépistage senior (arthrose, insuffisance rénale)"]
+      },
+      {
+        "icon": "scissors",
+        "title": "Chirurgie et stérilisation",
+        "text": "Interventions chirurgicales courantes selon un protocole anesthésique adapté, avec une prise en charge efficace de la douleur.",
+        "points": ["Stérilisation", "Soins dentaires", "Chirurgie des tissus mous"]
+      },
+      {
+        "icon": "scan",
+        "title": "Imagerie et laboratoire",
+        "text": "La clinique est équipée pour un diagnostic rapide, avec radiographie, échographie et analyses sur place.",
+        "points": ["Radiographie", "Échographie", "Analyses sanguines et urinaires"]
+      },
+      {
+        "icon": "apple",
+        "title": "Conseils et nutrition",
+        "text": "Votre rôle est essentiel : nous vous accompagnons au quotidien pour l'hygiène, la santé bucco-dentaire et l'alimentation.",
+        "points": ["Hygiène et santé bucco-dentaire", "Nutrition chiot, adulte et senior", "Produits recommandés en boutique"]
+      },
+      {
+        "icon": "heart",
+        "title": "Une clinique citoyenne",
+        "text": "Gestion responsable de l'eau et des déchets de soins, sécurité du personnel et amélioration des conditions de travail.",
+        "points": ["Tri sélectif des déchets", "Protection radiologique", "Solutions adaptées en fin de vie"]
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "L'équipe",
+    "title": "Des visages familiers, une même attention",
+    "intro": "Une petite équipe qui connaît vos animaux et prend le temps de vous écouter.",
+    "members": [
+      { "name": "Dr Hélène Dolignon", "role": "Docteur vétérinaire", "detail": "Médecine et chirurgie générales", "image": "/images/client/equipe-1.jpg" },
+      { "name": "Dr Maëlys Robin", "role": "Docteur vétérinaire", "detail": "Médecine et chirurgie générales", "image": "/images/client/equipe-2.jpg" },
+      { "name": "Bixente Valette", "role": "Auxiliaire spécialisé vétérinaire", "detail": "Accueil et soins", "image": "/images/client/equipe-3.jpg" },
+      { "name": "Alexandra Deoux", "role": "Auxiliaire spécialisée vétérinaire", "detail": "Accueil et soins", "image": "/images/client/equipe-4.jpg" }
+    ]
+  },
+  "hours": {
+    "eyebrow": "Horaires et accès",
+    "title": "Simple à trouver, facile à garer",
+    "public": [
+      { "day": "Lundi – Vendredi", "slots": "8h00 – 12h00 · 14h00 – 19h00" },
+      { "day": "Samedi", "slots": "8h30 – 13h00" },
+      { "day": "Dimanche", "slots": "Fermé" }
+    ],
+    "consultations_note": "Les consultations ont lieu uniquement sur rendez-vous : du lundi au vendredi de 8h30 à 12h00 et de 14h00 à 19h00, le samedi de 8h30 à 13h00.",
+    "access_title": "Nous rendre visite",
+    "access": [
+      { "icon": "pin", "label": "42 avenue Lucien Servanty, 31700 Blagnac" },
+      { "icon": "car", "label": "Parking privé devant la clinique" },
+      { "icon": "phone", "label": "05 61 71 24 02" }
+    ]
+  },
+  "emergency": {
+    "eyebrow": "Urgences",
+    "title": "Un doute sur une urgence ?",
+    "text": "Pendant les horaires d'ouverture, contactez directement la clinique : nous ferons le nécessaire pour prendre en charge votre animal au plus vite.",
+    "subtext": "En dehors des horaires d'ouverture, un service de garde assure la continuité des soins.",
+    "contacts": [
+      { "name": "Clinique Vétérinaire Vet-Urgentys", "address": "33 Route de Bayonne, 31300 Toulouse", "phone_display": "05 61 11 21 31", "phone_link": "+33561112131" },
+      { "name": "CHUV ENVT (École Nationale Vétérinaire)", "address": "23 Chemin des Capelles, 31300 Toulouse", "phone_display": "05 61 19 38 62", "phone_link": "+33561193862" }
+    ]
+  },
+  "vaccins": {
+    "eyebrow": "Vaccination",
+    "title": "Calendrier de suivi de votre compagnon",
+    "intro": "Des repères simples pour ne rien oublier. Ces recommandations sont indicatives et s'adaptent à chaque animal.",
+    "tabs": [
+      {
+        "id": "chiot",
+        "label": "Chiot",
+        "steps": [
+          { "age": "2 mois", "items": ["Primo vaccination CHPPiL", "Vermifuge", "Anti-puces et anti-tiques", "Identification (puce électronique ou tatouage)"] },
+          { "age": "3 mois", "items": ["Rappel CHPPiL + R", "Vermifuge", "Anti-parasitaires"] },
+          { "age": "6 mois", "items": ["Visite jeune adulte", "Vaccin piroplasmose", "Discussion stérilisation"] },
+          { "age": "1 an", "items": ["Rappel vaccins", "Passage à l'alimentation adulte"] }
+        ],
+        "note": "Tous les ans : rappel CHPPiL et Rage. Vermifuge tous les 6 mois, anti-parasitaire externe tous les mois."
+      },
+      {
+        "id": "chaton",
+        "label": "Chaton",
+        "steps": [
+          { "age": "2 mois", "items": ["Vaccination Typhus-Coryza", "Leucose", "Vermifugation"] },
+          { "age": "3 mois", "items": ["Rappel Typhus-Coryza", "Leucose", "Rage"] },
+          { "age": "6 mois", "items": ["Visite jeune adulte", "Stérilisation", "Vermifugation"] },
+          { "age": "1 an et 2 mois", "items": ["Rappel annuel", "Contrôle du poids"] }
+        ],
+        "note": "Tous les ans : rappel Typhus, Coryza et Leucose. Vermifuge tous les 6 mois, anti-parasitaire externe tous les mois."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions fréquentes",
+    "title": "Tout ce qu'il faut savoir avant de venir",
+    "items": [
+      { "q": "Comment prendre rendez-vous ?", "a": "Les consultations ont lieu uniquement sur rendez-vous. Vous pouvez remplir le formulaire de demande ci-dessous ou appeler la clinique au 05 61 71 24 02. Nous vous confirmons le créneau par téléphone." },
+      { "q": "Y a-t-il un parking sur place ?", "a": "Oui, un parking privé est à votre disposition devant la clinique, au 42 avenue Lucien Servanty à Blagnac." },
+      { "q": "Comment se déroule le calendrier de vaccination ?", "a": "Pour un chiot, la primo vaccination se fait vers 2 mois puis un rappel à 3 mois. Pour un chaton, les premières injections démarrent aussi à 2 mois. Un rappel annuel est ensuite recommandé. Le calendrier complet est détaillé plus haut sur cette page." },
+      { "q": "Comment préparer mon animal avant une chirurgie ou une anesthésie ?", "a": "En général, votre animal doit être à jeun depuis la veille au soir. Lors du rendez-vous de préparation, nous vous donnons les consignes précises pour son cas (jeûne, traitements, heure d'arrivée)." },
+      { "q": "Que faire en cas d'urgence le soir ou le week-end ?", "a": "En dehors des horaires d'ouverture, un service de garde assure la continuité des soins. Vous pouvez contacter la Clinique Vet-Urgentys au 05 61 11 21 31 ou le CHUV ENVT au 05 61 19 38 62." },
+      { "q": "Soignez-vous les nouveaux animaux de compagnie (NAC) ?", "a": "La clinique prend en charge les chiens et les chats. Pour les NAC, nous vous orientons vers une clinique spécialisée adaptée à votre animal." }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Demande de rendez-vous",
+    "title": "Dites-nous quand vous souhaitez venir",
+    "intro": "Remplissez ce formulaire : nous vous rappelons pour confirmer le créneau. Pour une urgence, appelez directement la clinique.",
+    "species": ["Chien", "Chat", "Chiot", "Chaton"],
+    "slots": ["Matin (8h30 – 12h00)", "Après-midi (14h00 – 19h00)", "Samedi matin (8h30 – 13h00)"],
+    "reasons": ["Consultation préventive / vaccination", "Consultation annuelle", "Problème de santé", "Suivi senior", "Chirurgie / stérilisation", "Soins dentaires", "Autre"]
+  },
+  "footer": {
+    "about": "Clinique vétérinaire pour chiens et chats à Blagnac, au 42 avenue Lucien Servanty. Médecine générale, prévention, chirurgie et imagerie.",
+    "legal_note": "Les demandes envoyées via ce formulaire ne valent pas confirmation de rendez-vous.",
+    "copyright": "Clinique Vétérinaire des Acacias"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clinique-acacias-blagnac.pages.dev/sitemap.xml

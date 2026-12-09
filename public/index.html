@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinique Vétérinaire des Acacias · Blagnac | Chiens et chats</title>
+<meta name="description" content="Clinique vétérinaire des Acacias à Blagnac : médecine générale, prévention, chirurgie, imagerie et analyses pour chiens et chats. Parking privé, demande de rendez-vous en ligne.">
+<meta name="theme-color" content="#1b6ca8">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://clinique-acacias-blagnac.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clinique Vétérinaire des Acacias · Blagnac">
+<meta property="og:description" content="Une équipe attentionnée pour chiens et chats à Blagnac. Ils adoreront y revenir !">
+<meta property="og:image" content="/images/client/clinique-acacias-blagnac.jpg">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="/images/client/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VeterinaryCare",
+  "name": "Clinique Vétérinaire des Acacias",
+  "url": "https://clinique-acacias-blagnac.pages.dev/",
+  "telephone": "+33561712402",
+  "email": "cvacacias31700@gmail.com",
+  "image": "https://clinique-acacias-blagnac.pages.dev/images/client/clinique-acacias-blagnac.jpg",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "42 avenue Lucien Servanty",
+    "postalCode": "31700",
+    "addressLocality": "Blagnac",
+    "addressCountry": "FR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "13:00" }
+  ]
+}
+</script>
+<style>
+  :root{
+    --blue:#1b6ca8;
+    --blue-deep:#0e3f66;
+    --blue-ink:#0b2f4e;
+    --mint:#b7e9c6;
+    --sky:#a9d8f5;
+    --cream:#f7fafc;
+    --sand:#f2f6f9;
+    --text:#1d3346;
+    --muted:#5b7185;
+    --line:#e2ebf2;
+    --white:#ffffff;
+    --radius:22px;
+    --shadow:0 18px 40px -18px rgba(15,63,102,.35);
+    --shadow-sm:0 10px 24px -14px rgba(15,63,102,.3);
+    --font-body:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    --font-display:'Fraunces',Georgia,'Times New Roman',serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--font-body);color:var(--text);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;font-size:16.5px}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:var(--font-display);color:var(--blue-ink);line-height:1.12;font-weight:600;letter-spacing:-.01em}
+  h2{font-size:clamp(1.8rem,4vw,2.7rem)}
+  p{color:var(--muted)}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);background:rgba(27,108,168,.09);padding:.45rem .9rem;border-radius:999px;margin-bottom:1rem}
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue)}
+  section{padding:clamp(3.5rem,7vw,6rem) 0}
+  .section-head{max-width:680px;margin-bottom:2.6rem}
+  .section-head p{margin-top:.9rem;font-size:1.02rem}
+  .center{text-align:center;margin-left:auto;margin-right:auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:var(--font-body);font-weight:700;font-size:.95rem;padding:.9rem 1.5rem;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;white-space:nowrap}
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 24px -12px rgba(27,108,168,.75)}
+  .btn-primary:hover{background:var(--blue-deep);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--blue-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+  .btn svg{width:18px;height:18px}
+  svg.i{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(247,250,252,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .topbar{background:var(--blue-deep);color:#dcebf7;font-size:.8rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+  .topbar a{font-weight:600;color:#fff}
+  .topbar .dot{opacity:.5;margin:0 .5rem}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.8rem}
+  .brand img{height:46px;width:auto}
+  .brand .name{font-family:var(--font-display);font-weight:700;font-size:1.08rem;color:var(--blue-ink);line-height:1.1}
+  .brand .name small{display:block;font-family:var(--font-body);font-weight:600;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-top:.15rem}
+  .menu{display:flex;align-items:center;gap:1.6rem;list-style:none}
+  .menu a{font-weight:600;font-size:.92rem;color:var(--text);transition:color .15s}
+  .menu a:hover{color:var(--blue)}
+  .nav-actions{display:flex;align-items:center;gap:.7rem}
+  .nav-actions .btn{padding:.75rem 1.15rem;font-size:.88rem}
+  .burger{display:none;background:none;border:1px solid var(--line);width:44px;height:44px;border-radius:12px;color:var(--blue-deep);cursor:pointer;align-items:center;justify-content:center}
+  .burger svg{width:24px;height:24px}
+  .mobile-menu{display:none;border-top:1px solid var(--line);background:#fff;padding:.5rem 0 1.2rem}
+  .mobile-menu.open{display:block}
+  .mobile-menu ul{list-style:none;display:flex;flex-direction:column;gap:.2rem}
+  .mobile-menu a{display:block;padding:.75rem .3rem;font-weight:600;border-bottom:1px solid var(--line)}
+  .mobile-menu .btn{width:100%;margin-top:1rem}
+
+  /* Hero */
+  .hero{position:relative;padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(3rem,6vw,5rem);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(900px 480px at 88% -10%,rgba(169,216,245,.55),transparent 60%),
+    radial-gradient(700px 420px at -10% 20%,rgba(183,233,198,.5),transparent 60%);
+    z-index:0}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  .hero h1{font-size:clamp(2.5rem,5.5vw,4rem);margin:.4rem 0 1.1rem;font-weight:700}
+  .hero .lead{font-size:1.12rem;max-width:34rem;color:var(--text)}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+  .badges{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.8rem}
+  .badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.88rem;font-weight:600;color:var(--blue-deep)}
+  .badge svg{width:18px;height:18px;color:var(--blue)}
+  .hero-visual{position:relative}
+  .hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.4;background:#dbe7f0}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .hero-float{position:absolute;background:#fff;border-radius:18px;padding:.85rem 1.05rem;box-shadow:var(--shadow-sm);border:1px solid var(--line);display:flex;align-items:center;gap:.7rem}
+  .hero-float .ic{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--mint),var(--sky));display:grid;place-items:center;color:var(--blue-deep)}
+  .hero-float strong{display:block;font-size:.92rem;color:var(--blue-ink)}
+  .hero-float span{font-size:.76rem;color:var(--muted)}
+  .hero-float.f1{top:1.2rem;left:-1rem}
+  .hero-float.f2{bottom:1.4rem;right:-.6rem}
+  .hero-float.f3{bottom:5.4rem;left:-1.4rem}
+
+  /* Highlights strip */
+  .highlights{background:var(--blue-deep);color:#fff;padding:0}
+  .highlights .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .hl{padding:2rem 1.6rem;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:.7rem}
+  .hl:last-child{border-right:none}
+  .hl .ic{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#bfe2f7}
+  .hl h3{color:#fff;font-family:var(--font-body);font-size:1.02rem;font-weight:700}
+  .hl p{color:#b7cfe0;font-size:.88rem}
+
+  /* Services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card .ic{width:52px;height:52px;border-radius:15px;background:linear-gradient(135deg,rgba(183,233,198,.7),rgba(169,216,245,.7));color:var(--blue-deep);display:grid;place-items:center;margin-bottom:1.1rem}
+  .card h3{font-size:1.25rem;margin-bottom:.5rem}
+  .card p{font-size:.94rem}
+  .card ul{list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:.45rem}
+  .card li{position:relative;padding-left:1.55rem;font-size:.9rem;color:var(--text)}
+  .card li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 3px rgba(27,108,168,.16)}
+
+  /* Team */
+  .team-sec{background:linear-gradient(180deg,#fff, #eef6fb)}
+  .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+  .member{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);text-align:center}
+  .member img{aspect-ratio:1/1;object-fit:cover;width:100%}
+  .member .body{padding:1.1rem 1rem 1.4rem}
+  .member h3{font-size:1.12rem}
+  .member .role{font-size:.82rem;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.05em;margin-top:.35rem}
+  .member .detail{font-size:.84rem;color:var(--muted);margin-top:.3rem}
+
+  /* Hours */
+  .hours-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem;box-shadow:var(--shadow-sm)}
+  .hours-list{list-style:none;display:flex;flex-direction:column;margin-top:.4rem}
+  .hours-list li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px dashed var(--line);font-weight:600}
+  .hours-list li:last-child{border-bottom:none}
+  .hours-list .day{color:var(--blue-ink)}
+  .hours-list .slots{color:var(--muted);font-weight:500;text-align:right}
+  .note{margin-top:1rem;font-size:.86rem;background:var(--sand);border-radius:14px;padding:.9rem 1rem;color:var(--muted);border:1px solid var(--line)}
+  .access-list{list-style:none;display:flex;flex-direction:column;gap:1rem;margin-top:.6rem}
+  .access-list li{display:flex;gap:.9rem;align-items:flex-start;font-weight:600;color:var(--text)}
+  .access-list .ic{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--mint),var(--sky));display:grid;place-items:center;color:var(--blue-deep);flex:none}
+  .panel .btn{margin-top:1.4rem;width:100%}
+
+  /* Emergency */
+  .emergency{background:var(--blue-ink);color:#e7f1f8;position:relative;overflow:hidden}
+  .emergency::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(169,216,245,.25),transparent 70%)}
+  .emergency h2{color:#fff}
+  .emergency p{color:#b7cfe0}
+  .emergency .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.15fr;gap:2.5rem;align-items:center}
+  .emergency .eyebrow{background:rgba(255,255,255,.12);color:#cde7f8}
+  .emergency .eyebrow::before{background:var(--mint)}
+  .urg-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .urg{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:1.2rem}
+  .urg h3{color:#fff;font-family:var(--font-body);font-size:1rem;margin-bottom:.35rem}
+  .urg .addr{font-size:.83rem;color:#a9c5d9;margin-bottom:.7rem}
+  .urg a{font-weight:700;color:var(--mint);font-size:.98rem}
+
+  /* Vaccins */
+  .tabs{display:flex;gap:.6rem;margin-bottom:1.6rem;flex-wrap:wrap}
+  .tab{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.6rem 1.3rem;font-weight:700;font-size:.9rem;color:var(--text);cursor:pointer;transition:.15s}
+  .tab.active{background:var(--blue);border-color:var(--blue);color:#fff}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.25rem;box-shadow:var(--shadow-sm);position:relative}
+  .step .age{display:inline-block;font-weight:800;color:#fff;background:var(--blue-deep);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;margin-bottom:.9rem}
+  .step ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+  .step li{font-size:.86rem;color:var(--text);padding-left:1.35rem;position:relative}
+  .step li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800}
+
+  /* FAQ */
+  .faq-sec{background:#eef6fb}
+  .faq-list{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:box-shadow .2s}
+  .faq.open{box-shadow:var(--shadow-sm);border-color:rgba(27,108,168,.35)}
+  .faq button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem 1.3rem;background:none;border:none;cursor:pointer;text-align:left;font-family:var(--font-body);font-weight:700;font-size:1rem;color:var(--blue-ink)}
+  .faq .chev{flex:none;width:30px;height:30px;border-radius:50%;background:rgba(27,108,168,.1);display:grid;place-items:center;color:var(--blue);transition:transform .25s}
+  .faq.open .chev{transform:rotate(180deg);background:var(--blue);color:#fff}
+  .faq .ans{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq .ans p{padding:0 1.3rem 1.3rem;font-size:.94rem;color:var(--muted)}
+
+  /* Booking */
+  .booking-sec{background:linear-gradient(160deg,#f7fafc, #e9f3fa)}
+  .booking-grid{display:grid;grid-template-columns:.9fr 1.2fr;gap:2.4rem;align-items:start}
+  .booking-aside .card{background:var(--blue-deep);color:#fff;border:none}
+  .booking-aside .card h3,.booking-aside .card p{color:#fff}
+  .booking-aside .card p{color:#b7cfe0}
+  .booking-aside ul{list-style:none;margin-top:1.2rem;display:flex;flex-direction:column;gap:.8rem}
+  .booking-aside li{display:flex;gap:.7rem;align-items:center;font-size:.92rem;color:#dcebf7}
+  .booking-aside svg{color:var(--mint)}
+  form.book{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.3rem);box-shadow:var(--shadow-sm)}
+  .field{margin-bottom:1.05rem}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .field label{display:block;font-weight:700;font-size:.86rem;color:var(--blue-ink);margin-bottom:.4rem}
+  .field label .req{color:#c0392b}
+  .field input,.field select,.field textarea{width:100%;font-family:var(--font-body);font-size:.95rem;padding:.8rem .95rem;border:1.5px solid var(--line);border-radius:12px;background:#fbfdfe;color:var(--text);transition:border-color .15s,box-shadow .15s}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(27,108,168,.14);background:#fff}
+  .field textarea{min-height:110px;resize:vertical}
+  .err{display:none;color:#c0392b;font-size:.78rem;margin-top:.35rem;font-weight:600}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#e07a6f;background:#fff6f5}
+  .field.invalid .err{display:block}
+  form.book .btn{width:100%;margin-top:.4rem}
+  .recap{display:none;margin-top:1.3rem;border:1.5px solid rgba(27,108,168,.35);background:#f2f9ff;border-radius:16px;padding:1.3rem}
+  .recap.show{display:block}
+  .recap h4{font-family:var(--font-display);color:var(--blue-ink);font-size:1.15rem;margin-bottom:.6rem}
+  .recap dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;font-size:.9rem}
+  .recap dt{color:var(--muted);font-weight:600}
+  .recap dd{color:var(--text);font-weight:600}
+  .recap .actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem}
+
+  /* Footer */
+  footer.site{background:var(--blue-ink);color:#b7cfe0;padding:3.5rem 0 1.5rem}
+  footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer .brand .name{color:#fff}
+  footer .brand .name small{color:var(--mint)}
+  footer p{color:#a9c5d9;font-size:.9rem;margin-top:1rem}
+  footer h4{color:#fff;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:1rem}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+  footer ul a,footer ul li{font-size:.9rem;color:#a9c5d9}
+  footer ul a:hover{color:#fff}
+  footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb0c7}
+  .footer-logo{height:48px;width:auto;background:#fff;border-radius:10px;padding:5px}
+
+  /* Sticky mobile CTA */
+  .mobile-bar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:70;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:.6rem .8rem;gap:.6rem}
+  .mobile-bar .btn{flex:1}
+
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:2.5rem}
+    .hero-visual{max-width:540px;margin:0 auto;width:100%}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .team-grid{grid-template-columns:repeat(2,1fr)}
+    .hours-grid{grid-template-columns:1fr}
+    .emergency .wrap{grid-template-columns:1fr}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .booking-grid{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:820px){
+    .menu{display:none}
+    .nav-actions .btn-call{display:none}
+    .burger{display:inline-flex}
+    .highlights .grid{grid-template-columns:1fr 1fr}
+    .hl:nth-child(2){border-right:none}
+    .hl{border-bottom:1px solid rgba(255,255,255,.12)}
+    .hero-float.f1{left:.4rem;top:.8rem}
+    .hero-float.f3{display:none}
+    .hero-float.f2{right:.4rem}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .svc-grid,.team-grid,.steps{grid-template-columns:1fr}
+    .urg-list{grid-template-columns:1fr}
+    .grid-2{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr}
+    .mobile-bar{display:flex}
+    body{padding-bottom:76px}
+    .topbar{font-size:.72rem}
+    .topbar .hours-txt{display:none}
+    .hero-float{font-size:.8rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <div class="wrap">
+      <span class="hours-txt">Lun–Ven 8h–12h / 14h–19h · Sam 8h30–13h</span>
+      <span>
+        <a href="tel:+33561712402">05 61 71 24 02</a>
+        <span class="dot">·</span>
+        <a href="mailto:cvacacias31700@gmail.com">cvacacias31700@gmail.com</a>
+      </span>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="#top" aria-label="Clinique Vétérinaire des Acacias, accueil">
+        <img src="/images/client/logo.png" alt="Logo Clinique Vétérinaire des Acacias">
+        <span class="name">Les Acacias<small>Clinique vétérinaire · Blagnac</small></span>
+      </a>
+      <ul class="menu" id="menu"></ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-call" href="tel:+33561712402">
+          <svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Appeler
+        </a>
+        <a class="btn btn-primary" href="#réservation" data-book>Prendre RDV</a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="i" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap"><ul id="mobileLinks"></ul><a class="btn btn-primary" href="#réservation" data-book>Demander un rendez-vous</a></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" id="hero-eyebrow">Clinique vétérinaire à Blagnac</span>
+        <h1 id="hero-title">Ils adoreront y revenir !</h1>
+        <p class="lead" id="hero-subtitle"></p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#réservation" data-book>
+            <svg class="i" viewBox="0 0 24 24"><path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M9 16l2 2 4-4"/></svg>
+            Demander un rendez-vous
+          </a>
+          <a class="btn btn-ghost" href="tel:+33561712402">
+            <svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            05 61 71 24 02
+          </a>
+        </div>
+        <div class="badges" id="hero-badges"></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img"><img id="hero-img" src="/images/client/clinique-acacias-blagnac.jpg" alt="Vétérinaire de la clinique des Acacias tenant un chaton lors d'une consultation"></div>
+        <div class="hero-float f1"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6.5C19 16.65 12 21 12 21z"/></svg></span><div><strong>Suivi personnalisé</strong><span>Chaque animal, chaque étape</span></div></div>
+        <div class="hero-float f2"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-6.5h9L18 17M7 10.5l1-3h8l1 3"/><circle cx="8" cy="19" r="1.4"/><circle cx="16" cy="19" r="1.4"/></svg></span><div><strong>Parking privé</strong><span>Devant la clinique</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="highlights">
+    <div class="wrap"><div class="grid" id="highlights"></div></div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Nos services</span>
+        <h2>Un accompagnement à chaque étape de sa vie</h2>
+        <p id="services-intro"></p>
+      </div>
+      <div class="svc-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section class="team-sec" id="equipe">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">L'équipe</span>
+        <h2>Des visages familiers, une même attention</h2>
+        <p id="team-intro"></p>
+      </div>
+      <div class="team-grid" id="team-grid"></div>
+    </div>
+  </section>
+
+  <section id="horaires">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Horaires et accès</span>
+        <h2>Simple à trouver, facile à garer</h2>
+      </div>
+      <div class="hours-grid">
+        <div class="panel">
+          <h3 style="font-size:1.2rem;margin-bottom:.3rem">Horaires d'accueil</h3>
+          <ul class="hours-list" id="hours-list"></ul>
+          <p class="note" id="consult-note"></p>
+        </div>
+        <div class="panel">
+          <h3 style="font-size:1.2rem;margin-bottom:.3rem">Nous rendre visite</h3>
+          <ul class="access-list" id="access-list"></ul>
+          <a class="btn btn-ghost" id="maps-btn" href="#" target="_blank" rel="noopener">
+            <svg class="i" viewBox="0 0 24 24"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Voir sur la carte
+          </a>
+          <a class="btn btn-primary" href="tel:+33561712402" style="margin-top:.8rem">
+            <svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler la clinique
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="emergency" id="urgences">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Urgences</span>
+        <h2>Un doute sur une urgence ?</h2>
+        <p id="emergency-text" style="margin-top:1rem;font-size:1rem"></p>
+        <p id="emergency-sub" style="margin-top:.8rem;font-size:.95rem"></p>
+      </div>
+      <div class="urg-list" id="urg-list"></div>
+    </div>
+  </section>
+
+  <section id="vaccins">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Vaccination</span>
+        <h2>Calendrier de suivi de votre compagnon</h2>
+        <p id="vaccins-intro"></p>
+      </div>
+      <div class="tabs" id="vaccin-tabs" role="tablist"></div>
+      <div class="steps" id="vaccin-steps"></div>
+      <p class="note" id="vaccin-note" style="max-width:100%"></p>
+    </div>
+  </section>
+
+  <section class="faq-sec" id="faq">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Tout ce qu'il faut savoir avant de venir</h2>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="booking-sec" id="réservation">
+    <div class="wrap">
+      <div class="booking-grid">
+        <div class="booking-aside">
+          <div class="card">
+            <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#cde7f8">Demande de rendez-vous</span>
+            <h3 style="font-size:1.6rem;margin-bottom:.6rem">Dites-nous quand vous souhaitez venir</h3>
+            <p id="booking-intro"></p>
+            <ul>
+              <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Réponse rapide par téléphone</li>
+              <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Parking privé sur place</li>
+              <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Consultations sur rendez-vous</li>
+            </ul>
+          </div>
+        </div>
+        <form class="book" id="bookForm" novalidate>
+          <div class="grid-2">
+            <div class="field" id="f-name">
+              <label for="ownerName">Nom du propriétaire <span class="req">*</span></label>
+              <input id="ownerName" name="ownerName" type="text" autocomplete="name" placeholder="Votre nom et prénom">
+              <span class="err">Merci d'indiquer votre nom.</span>
+            </div>
+            <div class="field" id="f-phone">
+              <label for="phone">Téléphone <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="06 12 34 56 78">
+              <span class="err">Merci d'indiquer un numéro de téléphone valide.</span>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="field" id="f-email">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr">
+              <span class="err">Merci d'indiquer une adresse email valide.</span>
+            </div>
+            <div class="field" id="f-pet">
+              <label for="petName">Nom de l'animal <span class="req">*</span></label>
+              <input id="petName" name="petName" type="text" placeholder="Ex : Filou">
+              <span class="err">Merci d'indiquer le nom de votre animal.</span>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="field" id="f-species">
+              <label for="species">Espèce <span class="req">*</span></label>
+              <select id="species" name="species"></select>
+              <span class="err">Merci de choisir une espèce.</span>
+            </div>
+            <div class="field" id="f-slot">
+              <label for="slot">Créneau souhaité <span class="req">*</span></label>
+              <select id="slot" name="slot"></select>
+              <span class="err">Merci de choisir un créneau.</span>
+            </div>
+          </div>
+          <div class="field" id="f-reason">
+            <label for="reason">Motif de consultation <span class="req">*</span></label>
+            <select id="reason" name="reason"></select>
+            <span class="err">Merci d'indiquer le motif.</span>
+          </div>
+          <div class="field" id="f-message">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Précisions utiles (âge de l'animal, symptômes, disponibilités...)"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <svg class="i" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            Envoyer ma demande
+          </button>
+          <div class="recap" id="recap" aria-live="polite">
+            <h4>Récapitulatif de votre demande</h4>
+            <dl id="recap-list"></dl>
+            <div class="actions">
+              <a class="btn btn-primary" id="recap-mail" href="#">
+                <svg class="i" viewBox="0 0 24 24"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+                Envoyer par email
+              </a>
+              <a class="btn btn-ghost" href="tel:+33561712402">
+                <svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Appeler la clinique
+              </a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#top"><img class="footer-logo" src="/images/client/logo.png" alt="Clinique Vétérinaire des Acacias"><span class="name">Les Acacias<small>Blagnac</small></span></a>
+        <p id="footer-about"></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>42 avenue Lucien Servanty<br>31700 Blagnac</li>
+          <li><a href="tel:+33561712402">05 61 71 24 02</a></li>
+          <li><a href="mailto:cvacacias31700@gmail.com">cvacacias31700@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul id="footer-nav"></ul>
+      </div>
+      <div>
+        <h4>Urgences</h4>
+        <ul>
+          <li>Vet-Urgentys<br><a href="tel:+33561112131">05 61 11 21 31</a></li>
+          <li>CHUV ENVT<br><a href="tel:+33561193862">05 61 19 38 62</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year"></span> <span id="footer-copy"></span></span>
+      <span id="footer-legal"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-ghost" href="tel:+33561712402">Appeler</a>
+  <a class="btn btn-primary" href="#réservation" data-book>Prendre RDV</a>
+</div>
+
+<script>
+(function(){
+  const icons = {
+    paw:'<path d="M12 5.5a1.6 1.6 0 1 0 0-.1M7.5 8a1.5 1.5 0 1 0 0-.1M16.5 8a1.5 1.5 0 1 0 0-.1M5 12.5a1.4 1.4 0 1 0 0-.1M19 12.5a1.4 1.4 0 1 0 0-.1"/><path d="M12 22c-2.5 0-5-1.4-5-4a5 5 0 0 1 10 0c0 2.6-2.5 4-5 4z"/>',
+    car:'<path d="M5 17h14M6 17l1.5-6.5h9L18 17M7 10.5l1-3h8l1 3"/><circle cx="8" cy="19" r="1.4"/><circle cx="16" cy="19" r="1.4"/>',
+    heart:'<path d="M12 21s-7-4.35-9.5-8.5A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6.5C19 16.65 12 21 12 21z"/>',
+    shield:'<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9.5 12l1.8 1.8 3.4-3.6"/>',
+    stethoscope:'<path d="M6 3v6a4 4 0 0 0 8 0V3M4 3h3M13 3h3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/>',
+    syringe:'<path d="M18 2l4 4M17 7l-9 9-3 1-1 3 3-1 1-3 9-9M13 7l4 4M11 9l4 4"/>',
+    scan:'<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M8 12h8"/>',
+    scissors:'<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 8l12 8M8 16L20 8"/>',
+    apple:'<path d="M12 7c-3-2-7 0-7 5 0 4 3 8 5 8 1 0 1.5-.5 2-.5s1 .5 2 .5c2 0 5-4 5-8 0-5-4-7-7-5z"/><path d="M12 7c0-2 1-4 3-4"/>',
+    pin:'<path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+    phone:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
+    mail:'<path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/>'
+  };
+  const ico = n => '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">'+(icons[n]||icons.paw)+'</svg>';
+  const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const $ = s => document.querySelector(s);
+
+  fetch('/data/content.json').then(r=>r.json()).then(render).catch(function(){
+    // Fallback: essential content if JSON fails to load
+    console.error('content.json indisponible');
+  });
+
+  function render(C){
+    document.title = C.meta.site_name + ' · ' + C.meta.city;
+    // nav
+    const navHTML = C.nav.map(n=>'<li><a href="'+esc(n.href)+'">'+esc(n.label)+'</a></li>').join('');
+    $('#menu').innerHTML = navHTML;
+    $('#mobileLinks').innerHTML = navHTML;
+    const footerNav = C.nav.concat([{label:'Demande de RDV',href:'#réservation'}]).map(n=>'<li><a href="'+esc(n.href)+'">'+esc(n.label)+'</a></li>').join('')+'<li><a href="'+esc(C.contact.shop_url)+'" target="_blank" rel="noopener">'+esc(C.contact.shop_label)+'</a></li>';
+    $('#footer-nav').innerHTML = footerNav;
+
+    // hero
+    $('#hero-eyebrow').textContent = C.hero.eyebrow;
+    $('#hero-title').textContent = C.hero.title;
+    $('#hero-subtitle').textContent = C.hero.subtitle;
+    const hi = $('#hero-img'); if(C.hero.image){hi.src=C.hero.image;} hi.alt=C.hero.image_alt||hi.alt;
+    $('#hero-badges').innerHTML = C.hero.badges.map(b=>'<span class="badge">'+ico(b.icon)+esc(b.label)+'</span>').join('');
+
+    // highlights
+    $('#highlights').innerHTML = C.highlights.map(h=>'<div class="hl"><span class="ic">'+ico(h.icon)+'</span><h3>'+esc(h.title)+'</h3><p>'+esc(h.text)+'</p></div>').join('');
+
+    // services
+    $('#services-intro').textContent = C.services.intro;
+    $('#services-grid').innerHTML = C.services.items.map(s=>'<article class="card"><span class="ic">'+ico(s.icon)+'</span><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p><ul>'+s.points.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></article>').join('');
+
+    // team
+    $('#team-intro').textContent = C.team.intro;
+    $('#team-grid').innerHTML = C.team.members.map(m=>'<article class="member"><img src="'+esc(m.image)+'" alt="'+esc(m.name)+', '+esc(m.role)+'" loading="lazy" width="300" height="300"><div class="body"><h3>'+esc(m.name)+'</h3><div class="role">'+esc(m.role)+'</div><div class="detail">'+esc(m.detail)+'</div></div></article>').join('');
+
+    // hours
+    $('#hours-list').innerHTML = C.hours.public.map(h=>'<li><span class="day">'+esc(h.day)+'</span><span class="slots">'+esc(h.slots)+'</span></li>').join('');
+    $('#consult-note').textContent = C.hours.consultations_note;
+    $('#access-list').innerHTML = C.hours.access.map(a=>'<li><span class="ic">'+ico(a.icon)+'</span><span>'+esc(a.label)+'</span></li>').join('');
+    $('#maps-btn').href = C.contact.maps_url;
+
+    // emergency
+    $('#emergency-text').textContent = C.emergency.text;
+    $('#emergency-sub').textContent = C.emergency.subtext;
+    $('#urg-list').innerHTML = C.emergency.contacts.map(u=>'<div class="urg"><h3>'+esc(u.name)+'</h3><div class="addr">'+esc(u.address)+'</div><a href="tel:'+esc(u.phone_link)+'">'+esc(u.phone_display)+'</a></div>').join('');
+
+    // vaccins
+    $('#vaccins-intro').textContent = C.vaccins.intro;
+    renderVaccins(C, C.vaccins.tabs[0].id);
+
+    // faq
+    $('#faq-list').innerHTML = C.faq.items.map((f,i)=>'<div class="faq" data-i="'+i+'"><button type="button" aria-expanded="false"><span>'+esc(f.q)+'</span><span class="chev"><svg class="i" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="ans"><p>'+esc(f.a)+'</p></div></div>').join('');
+    bindFaq();
+
+    // booking selects
+    $('#booking-intro').textContent = C.booking.intro;
+    fillSelect('#species', C.booking.species, 'Choisir une espèce');
+    fillSelect('#slot', C.booking.slots, 'Choisir un créneau');
+    fillSelect('#reason', C.booking.reasons, 'Choisir un motif');
+
+    // footer
+    $('#footer-about').textContent = C.footer.about;
+    $('#footer-legal').textContent = C.footer.legal_note;
+    $('#footer-copy').textContent = C.footer.copyright;
+    $('#year').textContent = new Date().getFullYear();
+  }
+
+  function renderVaccins(C, id){
+    const tabs = C.vaccins.tabs;
+    const tab = tabs.find(t=>t.id===id) || tabs[0];
+    $('#vaccin-tabs').innerHTML = tabs.map(t=>'<button type="button" role="tab" class="tab'+(t.id===tab.id?' active':'')+'" data-id="'+t.id+'" aria-selected="'+(t.id===tab.id)+'">'+esc(t.label)+'</button>').join('');
+    $('#vaccin-steps').innerHTML = tab.steps.map(s=>'<div class="step"><span class="age">'+esc(s.age)+'</span><ul>'+s.items.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul></div>').join('');
+    $('#vaccin-note').textContent = tab.note;
+    $('#vaccin-tabs').querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>renderVaccins(C,b.dataset.id)));
+  }
+
+  function fillSelect(sel, opts, placeholder){
+    const el=$(sel);
+    el.innerHTML = '<option value="">'+esc(placeholder)+'</option>'+opts.map(o=>'<option value="'+esc(o)+'">'+esc(o)+'</option>').join('');
+  }
+
+  function bindFaq(){
+    document.querySelectorAll('.faq').forEach(function(item){
+      const btn=item.querySelector('button');
+      const ans=item.querySelector('.ans');
+      btn.addEventListener('click',function(){
+        const open=item.classList.contains('open');
+        document.querySelectorAll('.faq').forEach(function(o){
+          o.classList.remove('open');
+          o.querySelector('.ans').style.maxHeight=null;
+          o.querySelector('button').setAttribute('aria-expanded','false');
+        });
+        if(!open){
+          item.classList.add('open');
+          ans.style.maxHeight=ans.scrollHeight+'px';
+          btn.setAttribute('aria-expanded','true');
+        }
+      });
+    });
+  }
+
+  // Mobile menu
+  const burger=$('#burger'), mm=$('#mobileMenu');
+  burger.addEventListener('click',function(){
+    const open=mm.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mm.addEventListener('click',function(e){ if(e.target.closest('a')){mm.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+
+  // Booking form
+  const form=$('#bookForm');
+  const rules={
+    ownerName: v=>v.trim().length>=2,
+    phone: ()=> /^[+()\d\s.\-]{8,}$/.test($('#phone').value.trim()),
+    email: ()=>{ const v=$('#email').value.trim(); return v==='' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); },
+    petName: v=>v.trim().length>=1,
+    species: v=>v!=='',
+    slot: v=>v!=='',
+    reason: v=>v!==''
+  };
+  const fid={ownerName:'f-name',phone:'f-phone',email:'f-email',petName:'f-pet',species:'f-species',slot:'f-slot',reason:'f-reason'};
+  function validate(){
+    let ok=true;
+    for(const k in rules){
+      const el=document.getElementById(k);
+      const valid=rules[k](el.value);
+      document.getElementById(fid[k]).classList.toggle('invalid',!valid);
+      if(!valid) ok=false;
+    }
+    return ok;
+  }
+  ['ownerName','phone','email','petName'].forEach(function(id){
+    const el=document.getElementById(id);
+    el.addEventListener('blur',function(){
+      if(el.value!==''){ document.getElementById(fid[id]).classList.toggle('invalid',!rules[id](el.value)); }
+    });
+  });
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!validate()){
+      const bad=form.querySelector('.field.invalid');
+      if(bad) bad.scrollIntoView({behavior:'smooth',block:'center'});
+      return;
+    }
+    const data={
+      'Nom': $('#ownerName').value.trim(),
+      'Téléphone': $('#phone').value.trim(),
+      'Email': $('#email').value.trim()||'Non renseigné',
+      'Animal': $('#petName').value.trim(),
+      'Espèce': $('#species').value,
+      'Créneau souhaité': $('#slot').value,
+      'Motif': $('#reason').value,
+      'Message': $('#message').value.trim()||'—'
+    };
+    document.getElementById('recap-list').innerHTML = Object.entries(data).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('');
+    const bodyLines=['Bonjour,','','Je souhaite prendre rendez-vous à la clinique.','']
+      .concat(Object.entries(data).map(([k,v])=>k+' : '+v));
+    const subject='Demande de rendez-vous – '+data['Animal']+' ('+$('#species').value+')';
+    const mailto='mailto:cvacacias31700@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(bodyLines.join('\n'));
+    document.getElementById('recap-mail').href=mailto;
+    const rec=document.getElementById('recap');
+    rec.classList.add('show');
+    rec.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  // smooth-scroll for booking triggers
+  document.querySelectorAll('[data-book]').forEach(function(a){
+    a.addEventListener('click',function(){ setTimeout(()=>$('#ownerName').focus({preventScroll:true}),600); });
+  });
+})();
+</script>
+</body>
+</html>
